@@ -1,4 +1,4 @@
-Tutorials, HOWTOs, White Papers, API References, etc., pertaining to the MWT Decision Service.
+## Tutorials, HOWTOs, White Papers, API References, etc., pertaining to the MWT Decision Service.
 
 [[DS Tutorial|Tutorial]] >> Quickest way to learn about using the Decision Service.
 
