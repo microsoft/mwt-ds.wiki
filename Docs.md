@@ -9,4 +9,4 @@ HOWTOs:
 * [[How to Track competing predictions in real time|Dashboard]]. »
 * [[How to Delete your instance|Cleaning Up]] » to save money and/or conserve your quota.
 
-[[API Reference|APIRef]]
+[[API Reference]]
