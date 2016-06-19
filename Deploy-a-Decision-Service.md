@@ -9,8 +9,9 @@ For advanced users who want to customize the deployment further, the code can be
 VERY IMPORTANT: Do NOT try to "Use existing" Resource Group. Always select a new one. Otherwise, your deployment is likely to fail.  
 Fill out the parameter values for your application, accept the terms, and click Create.  
 5. After clicking Create, Azure portal will validate parameters and submit the actual deployment. To track progress, click on the "Deployment started ..." link as shown below. (Note: we are aware that there are some existing issues with deployment, usually redeploying would resolve these. In particular, if you encounter an error during provisioning with the status of "Conflict" and a message relating to "UpdateSiteSourceControl" or "Bad Gateway", retrying should help.)  
+![deployment started](https://raw.githubusercontent.com/Microsoft/mwt-ds/master/images/deploy-track.jpg)  
 6. Alternatively, you can also check the status of deployment through the Resource Group itself. On the left hand side menu, click Resource Groups and choose the one you named earlier.  
-
+![track deployment](https://raw.githubusercontent.com/Microsoft/mwt-ds/master/images/deploy-track-rg.jpg)  
 7. Once deployment is finished, there will be several important outputs displayed:  
 
 * MANAGEMENTCENTERADDRESS : the address of the Management Center to manage various properties of the Decision Service
@@ -20,3 +21,4 @@ Fill out the parameter values for your application, accept the terms, and click 
 * WEBSERVICETOKEN : the token to include in any HTTP request to the Web Service Endpoint
 * ONLINETRAINERTOKEN : the token to include in any HTTP request to the Online Trainer
 To view more properties such as Azure Storage and Event Hub connection strings or to obtain more documentation on how different pieces of the service fit together, visit the Management Center. 
+![deployment summary](https://raw.githubusercontent.com/Microsoft/mwt-ds/master/images/deploy-output.jpg)
