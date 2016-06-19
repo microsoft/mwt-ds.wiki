@@ -19,6 +19,6 @@ Fill out the parameter values for your application, accept the terms, and click 
 * CLIENTLIBRARYURL : the settings URI which is needed by the Client Library to retrieve the configuration state of the system
 * WEBSERVICEADDRESS : the token to include in any HTTP request to the Web Service Endpoint
 * WEBSERVICETOKEN : the token to include in any HTTP request to the Web Service Endpoint
-* ONLINETRAINERTOKEN : the token to include in any HTTP request to the Online Trainer
+* ONLINETRAINERTOKEN : the token to include in any HTTP request to the Online Trainer  
 To view more properties such as Azure Storage and Event Hub connection strings or to obtain more documentation on how different pieces of the service fit together, visit the Management Center. 
 ![deployment summary](https://raw.githubusercontent.com/Microsoft/mwt-ds/master/images/deploy-output.jpg)
