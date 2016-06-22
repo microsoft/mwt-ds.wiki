@@ -9,7 +9,7 @@
 HOWTOs:
 * [[How to Verify that your Decision Service is working|Verify]]. »
 * [[How to Track competing predictions in real time|Dashboard]]. »
-* [[How to Delete your instance|Cleaning Up]] » to save money and/or conserve your quota.
+* [[How to Delete your instance|Cleaning Up]] » to save money, conserve your quota, etc.
 
 [[FAQ List]]
 
