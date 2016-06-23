@@ -1,4 +1,4 @@
-Here is a brief overview of how to deploy a Decision Service in your own Azure Subscription. Please see the [MWT White Paper](http://research.microsoft.com/en-US/projects/mwt/mwt-intro.pdf) for more information on MWT concepts and terminology.
+Here is a brief overview of how to deploy a Decision Service in your own Azure Subscription. Please see the [MWT White Paper](https://github.com/Microsoft/mwt-ds/raw/master/images/MWT-WhitePaper.pdf) for more information on MWT concepts and terminology.
 
 1. Visit the [DS Home Page](http://aka.ms/mwt) and click on the "Log in" button on the top right.  
 2. Follow the instructions to sign in. If you get an error during this process, try opening your browser in Private or Incognito mode.  
