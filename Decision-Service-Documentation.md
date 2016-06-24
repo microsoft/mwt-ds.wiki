@@ -1,10 +1,8 @@
-## Tutorials, HOWTOs, White Papers, API References, Troubleshooting Guides, FAQ Lists, etc., pertaining to the MWT Decision Service.
-
 [[Decision Service Tutorials|Tutorial]]: Quickest way to learn about using the Decision Service.
 
 [[Troubleshooting Guide]]
 
-[MWT White Paper](http://research.microsoft.com/en-US/projects/mwt/mwt-intro.pdf): Methodology;  system design; how to make the DS fit your application; past deployments; experimental evaluation; ....
+[MWT White Paper](https://github.com/Microsoft/mwt-ds/raw/master/images/MWT-WhitePaper.pdf): Methodology;  system design; how to make the DS fit your application; past deployments; experimental evaluation; ....
 
 HOWTOs:
 * [[How to Track competing predictions in real time|Dashboard]].
