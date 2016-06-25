@@ -1,4 +1,4 @@
-[[Decision Service Tutorials|Tutorial]]: Quickest way to learn about using the Decision Service.
+[[Decision Service Tutorials|Tutorial]]: Quickest way to learn about using the [MWT Decision Service](https://aka.ms/mwt).
 
 [[Troubleshooting Guide]]
 
