@@ -9,8 +9,7 @@ If you encounter an error during provisioning with the status of "Conflict" and 
 1. Go to the Azure portal at https://portal.azure.com .
 1. Click on Resource Groups in the left navigation menu.
 1. Find the resource group under which you deployed, and click on it.
-1. In the list of resources, find and click on the Management Center.  
-It's the one named {RG}-mc-*, where {RG} is the name of your resource group.
+1. In the list of resources, find and click on the Management Center named mc-{RG}*, where {RG} is the name of your resource group.
 1. In the settings, under General, click on Application Settings.
 1. Under App settings, you will see the Password.
 
