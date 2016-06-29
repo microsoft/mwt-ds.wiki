@@ -12,6 +12,14 @@ If you happen to be in the Deployment panel, you can also click on the Managemen
 ### How many features/actions can I have?
 
 ### What are the parts of a default deployment, and how much do they cost?
+An uncustomized instance of the Decision Service (DS) includes the following Azure resources:
+* [Storage Account](https://azure.microsoft.com/en-us/pricing/details/storage/)
+* [Cloud Service with a standard D1_v2 worker role](https://azure.microsoft.com/en-us/pricing/details/cloud-services/)
+* [Service Bus with 4 standard Event Hubs](https://azure.microsoft.com/en-us/pricing/details/event-hubs/)
+* [Two instances of Stream Analytics, each with 1 throughput unit ](https://azure.microsoft.com/en-us/pricing/details/stream-analytics/)
+* [1 Basic Web App service to host the Management Console and expose an HTTP endpoint](https://azure.microsoft.com/en-us/pricing/details/app-service/)
+
+There are many ways to get a [free subscription on Azure](https://azure.microsoft.com/en-us/free/).  For non-free subscriptions, an uncustomized deployment costs around $0.20 per hour.
 
 ### How do I warm-start a model with a set of pre-existing examples?
 
