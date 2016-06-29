@@ -4,6 +4,14 @@ The portal sometimes fails to open our deployment template, simply retry should 
 ### Known issues with deployment:
 If you encounter an error during provisioning with the status of "Conflict" and a message relating to "UpdateSiteSourceControl" or "Bad Gateway", retry the deployment.
 
+### Where can I find the Management Center?
+
+1. Go to the Azure portal at https://portal.azure.com .
+1. Click on Resource Groups in the left navigation menu.
+1. Find the resource group under which you deployed, and click on it.
+1. In the list of resources, find and click on the Management Center named mc-{RG}*, where {RG} is the name of your resource group.
+1. Click on Browse to open the website or copy and paste the URL displayed.
+
 ### Where can I find the password for my deployed management center?
 
 1. Go to the Azure portal at https://portal.azure.com .
