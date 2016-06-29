@@ -6,4 +6,4 @@ Welcome to the Multiworld Testing Decision Service Wiki. If this is the first ti
 4. View our [[API Reference]]
 5. View the [[FAQ List]]
 
-Click on other documentations on the sidebar for more information.
+Click on other documentations on the sidebar for more information. Contributions to this Wiki are welcome.
