@@ -6,6 +6,7 @@
 
 HOWTOs:
 * [[How to Track competing predictions in real time|Dashboard]].
+* [[How to Extract your model for experimentation outside of the DS|Extract a Model]]
 * [[How to Delete your instance|Cleaning Up]] to save money, conserve your quota, etc.
 
 [[FAQ List]]
