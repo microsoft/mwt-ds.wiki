@@ -1,3 +1,9 @@
+### After clicking Deploy To Azure, I get redirected to the Azure portal page but nothing shows up, what to do?
+The portal sometimes fails to open our deployment template, simply retry should fix this.
+
+### Known issues with deployment:
+If you encounter an error during provisioning with the status of "Conflict" and a message relating to "UpdateSiteSourceControl" or "Bad Gateway", retry the deployment.
+
 ### Where can I find the password for my deployed management center?
 
 1. Go to the Azure portal at https://portal.azure.com .
