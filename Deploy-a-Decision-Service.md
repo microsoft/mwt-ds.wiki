@@ -2,7 +2,7 @@ Here is a brief overview of how to deploy a Decision Service in your own Azure S
 
 1. Go to the [DS Home Page](http://aka.ms/mwt).
 2. Click on "Deploy To Azure". You will be redirected to the Azure Portal and prompted with a blade titled "Custom deployment" as shown below.  
-![starting deployment](https://raw.githubusercontent.com/Microsoft/mwt-ds/master/images/StartDeployment.PNG)  
+![starting deployment](https://raw.githubusercontent.com/Microsoft/mwt-ds/master/images/StartDeployment.jpg)  
 Tip: Click on the tooltip button next to each parameter to view its description.  
 For advanced users who want to customize the deployment further, the code can be found on our Github repository.  
 3. Fill out the parameter values for your application, accept the terms, and click Create.  
