@@ -14,7 +14,7 @@ Here is how the DS HTTP API arranges these parts into HTTP messages:
 * Both POST requests must carry the password in their "auth" header.
 * The URL for sending the context is the web service address, appended with '/API/' and the decision type. Our running example in this tutorial uses action-dependent features, with a 'ranker' decision type. Contexts without action-dependent features can be used with the 'policy' decision type. See the Front-end [[HTTP API Reference]] for more details.
 * The body of the 1st POST should be a context encoded in JSON format, as described on https://github.com/JohnLangford/vowpal_wabbit/wiki/JSON.
-* The response from the 1st POST is a JSON-encoded string, one of whose fields is "Action". Th value of that field is an array of integers, representing decisions ordered from best to worst.
+* The response from the 1st POST is a JSON-encoded string, one of whose fields is "Actions". The value of that field is an array of integers, representing decisions ordered from best to worst.
 * The event ID is the value of the response's EventId field. That value is a string.
 * The URL for sending the reward is the web service address, appended with '/API/reward/', followed by the event ID.
 * The reward itself is sent as a floating-point number in the body of the 2nd POST. Nothing else should be in that body.
@@ -64,7 +64,7 @@ We are now ready to unpack the response:
 
             var utf8response = UnicodeEncoding.UTF8.GetString(response);
             JObject jobj = JObject.Parse(utf8response);
-            JArray actions = (JArray)jobj["Action"];
+            JArray actions = (JArray)jobj["Actions"];
             int topAction = (int)actions[0];
             
 Of course, you can also look at other elements of the array if you are interested in the complete ranking rather than just the top action.
@@ -90,7 +90,7 @@ And that's it! For your convenience, here is all of the above code collected tog
 
             // set up
             var wc = new WebClient();
-            wc.Headers.Add("Authorization", myPassword);
+            wc.Headers.Add("auth", myPassword);
             readonly string baseUrl = "http://app123-mc-jvj7wdddvsdwe.azurewebsites.net";
 
             // send context
@@ -103,7 +103,7 @@ And that's it! For your convenience, here is all of the above code collected tog
             // decode response (decision + event ID)
             var utf8response = UnicodeEncoding.UTF8.GetString(response);
             JObject jobj = JObject.Parse(utf8response);
-            JArray actions = (JArray)jobj["Action"];
+            JArray actions = (JArray)jobj["Actions"];
             int topAction = (int)actions[0];
             string eventID = (string)jobj["EventId"];
 
