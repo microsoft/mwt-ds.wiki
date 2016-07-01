@@ -24,8 +24,8 @@ If you encounter an error during provisioning with the status of "Conflict" and 
 If you happen to be in the Deployment panel, you can also click on the Management_Center from there, and find the MANAGEMENTPASSWORD among the Inputs.
 
 ### How do I update my Management Center to the latest code from github?
-1. Open the Management Center resource from Azure portal as instructed above
-1. In Settings -> Application Settings, click on Deployment Source
+1. Open the Management Center resource from Azure portal as instructed above.
+1. Click on Settings to open the settings tab, then click on Deployment Source.
 1. Click on Sync, this will trigger a pull from github and redeploy of the website.
 
 ### How many features/actions can I have?
