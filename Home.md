@@ -1,9 +1,18 @@
-Welcome to the Multiworld Testing Decision Service Wiki. If this is the first time you're using the system, follow the links below to get started:
+Welcome to the Multiworld Testing Decision Service Wiki.  Follow the links below to get started:
 
-1. [[How to deploy the Decision Service |Deploy a Decision Service]]
-2. [[Take your service for a test drive |Decision Service Test Drive]]
-3. Once you are ready for integration, the service has two entry points where data can be sent to: [[Client Library |Client Library Tutorial]] or [[Web Service Endpoint |Interact via HTTP]]
-4. View our [[API Reference]]
-5. View the [[FAQ List]]
+[[Decision Service Tutorials|Tutorial]]: Quickest way to learn about using the [MWT Decision Service](https://aka.ms/mwt).
 
-Click on other documentations on the sidebar for more information. Contributions to this Wiki are welcome.
+[[Troubleshooting Guide]]
+
+[MWT White Paper](https://github.com/Microsoft/mwt-ds/raw/master/images/MWT-WhitePaper.pdf): Methodology;  system design; how to make the DS fit your application; past deployments; experimental evaluation; ....
+
+HOWTOs:
+* [[How to Track competing predictions in real time|Dashboard]].
+* [[How to Extract your model for experimentation outside of the DS|Extract a Model]]
+* [[How to Delete your instance|Cleaning Up]] to save money, conserve your quota, etc.
+
+[[FAQ List]]
+
+[[API Reference]]
+
+Click on other pages in the sidebar for more information. Contributions to this Wiki are welcome.
