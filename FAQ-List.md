@@ -21,7 +21,7 @@ In some cases, the Azure services we rely on may themselves be down. This is not
 1. In the settings, under General, click on Application Settings.
 1. Under App settings, you will see the Password.
 
-If you happen to be in the Deployment panel, you can also click on the Management_Center from there, and find the MANAGEMENTPASSWORD among the Inputs.
+If you happen to be in the Deployment panel, you can also click on the Management_Center from there, and find the MANAGEMENT CENTER PASSWORD among the Inputs.
 
 ### How do I update my Management Center to the latest code from github?
 1. Open the Management Center resource from Azure portal as instructed above.
