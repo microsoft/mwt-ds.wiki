@@ -2,7 +2,7 @@
 The portal sometimes fails to open our deployment template, simply retrying should fix this.
 
 ### Known issues with deployment:
-If you encounter an error during provisioning with the status of "Conflict" and a message relating to "UpdateSiteSourceControl" or "Bad Gateway", retry the deployment.
+In some situations, the Azure services we rely on may themselves be down. This is not a problem with the Decision Service itself, please retry deployment at a later time.
 
 ### Where can I find the Management Center?
 
