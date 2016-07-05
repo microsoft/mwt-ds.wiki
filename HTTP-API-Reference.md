@@ -1,5 +1,6 @@
 For a less terse introduction to the Front-end HTTP API, see the [[Tutorial|Interact via HTTP]].
-Implementation can be found [[here|https://github.com/Microsoft/mwt-ds/blob/master/mc/Controllers/APIController.cs]]
+
+Implementation can be found [[here|https://github.com/Microsoft/mwt-ds/blob/master/mc/Controllers/APIController.cs]].
 
 ## Contexts
 Request type: POST
