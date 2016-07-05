@@ -2,7 +2,7 @@
 The portal sometimes fails to open our deployment template, simply retrying should fix this.
 
 ### Known issues with deployment:
-In some situations, the Azure services we rely on may themselves be down. This is not a problem with the Decision Service itself, please retry deployment at a later time.
+In some cases, the Azure services we rely on may themselves be down. This is not a problem with the Decision Service itself. Please retry your deployment at a later time; if the problem persists, please open an issue [here](https://github.com/Microsoft/mwt-ds/issues).
 
 ### Where can I find the Management Center?
 
