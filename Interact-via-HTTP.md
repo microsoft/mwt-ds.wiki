@@ -12,11 +12,11 @@ Each interaction with the DS has 3 parts:
 Here is how the DS HTTP API arranges these parts into HTTP messages:
 * It expects the 1st and 3rd parts of the interaction as POST requests. It returns the 2nd part as the response to the 1st POST request. The response to the other POST request can be ignored.
 * Both POST requests must carry the password in their "auth" header.
-* The URL for sending the context is the web service address, appended with '/API/' and the decision type. Our running example in this tutorial uses action-dependent features, with a 'ranker' decision type. Contexts without action-dependent features can be used with the 'policy' decision type. See the Front-end [[HTTP API Reference]] for more details.
+* The URL for sending the context is the web service address, appended with '/API/' and the decision type. Our running example in this tutorial uses action-dependent features, with a 'Ranker' decision type. Contexts without action-dependent features can be used with the 'Policy' decision type. See the Front-end [[HTTP API Reference]] for more details.
 * The body of the 1st POST should be a context encoded in JSON format, as described on https://github.com/JohnLangford/vowpal_wabbit/wiki/JSON.
 * The response from the 1st POST is a JSON-encoded string, one of whose fields is "Actions". The value of that field is an array of integers, representing decisions ordered from best to worst.
 * The event ID is the value of the response's EventId field. That value is a string.
-* The URL for sending the reward is the web service address, appended with '/API/reward/', followed by the event ID.
+* The URL for sending the reward is the web service address, appended with '/API/Reward/?eventId=', followed by the event ID.
 * The reward itself is sent as a floating-point number in the body of the 2nd POST. Nothing else should be in that body.
 
 ### The Detailed Version
@@ -28,15 +28,15 @@ We will now walk through a simple but complete example of an interaction. This e
             using Newtonsoft.Json;
             using Newtonsoft.Json.Linq;
         
-Both POST requests must carry the password in their header. For example, if your password is stored in the variable myPassword then you can start preparing your POST as follows:
+Both POST requests must carry the password (=web service token) in their header. For example, if your password is stored in the variable myPassword then you can start preparing your POST as follows:
 
             var wc = new WebClient();
             wc.Headers.Add("auth", myPassword);
             
-The next piece of information to encode is the URL to which the POST will be sent. For sending the context (1st POST), the web service address must be appended with a '/' followed by the decision type. For the present purposes, the decision type is always 'ranker'. For example, if your web service address is http://app123-mc-jvj7wdddvsdwe.azurewebsites.net, then you can encode it like this:
+The next piece of information to encode is the URL to which the POST will be sent. For sending the context (1st POST), the web service address must be appended with a '/' followed by the decision type. For the present purposes, the decision type is always 'Ranker'. For example, if your web service address is http://app123-mc-jvj7wdddvsdwe.azurewebsites.net, then you can encode it like this:
 
             readonly string baseUrl = "http://app123-mc-jvj7wdddvsdwe.azurewebsites.net";
-            readonly string contextType = "ranker";
+            readonly string contextType = "Ranker";
             string contextUri = string.Format(CultureInfo.InvariantCulture, "{0}/API/{1}", baseUrl, contextType);
         
 Now it's time to encode the context. Here is a JSON encoding of a simple example that uses action-dependent features:
@@ -68,10 +68,10 @@ We are now ready to unpack the response:
             int topAction = (int)actions[0];
             
 Of course, you can also look at other elements of the array if you are interested in the complete ranking rather than just the top action.
-To function properly, the DS must receieve a reward POST for every context POST. The URL for sending the reward is the web service address, appended with '/reward/', followed by the event ID. You can extract the event ID from the reponse to the 1st POST and encode the reward URL as follows:
+To function properly, the DS must receieve a reward POST for every context POST. The URL for sending the reward is the web service address, appended with '/Reward/?eventId=', followed by the event ID. You can extract the event ID from the reponse to the 1st POST and encode the reward URL as follows:
 
             string eventID = (string)jobj["EventId"];
-            string rewardUri = string.Format(CultureInfo.InvariantCulture, "{0}/API/reward/{1}", baseUrl, eventID);
+            string rewardUri = string.Format(CultureInfo.InvariantCulture, "{0}/API/Reward/?eventId={1}", baseUrl, eventID);
             
 The reward is sent as the body of the 2nd POST. So the 2nd POST can be achieved as follows:
 
@@ -94,7 +94,7 @@ And that's it! For your convenience, here is all of the above code collected tog
             readonly string baseUrl = "http://app123-mc-jvj7wdddvsdwe.azurewebsites.net";
 
             // send context
-            readonly string contextType = "ranker";
+            readonly string contextType = "Ranker";
             string contextUri = string.Format(CultureInfo.InvariantCulture, "{0}/API/{1}", baseUrl, contextType);
             string contextString = "{ Age: 25, Location: \"New York\", _multi: [{ Topic: 1}, { Topic: 2}]}";
             byte[] context = System.Text.Encoding.ASCII.GetBytes(contextString);
@@ -108,7 +108,7 @@ And that's it! For your convenience, here is all of the above code collected tog
             string eventID = (string)jobj["EventId"];
 
             // send reward
-            string rewardUri = string.Format(CultureInfo.InvariantCulture, "{0}/API/reward/{1}", baseUrl, eventID);
+            string rewardUri = string.Format(CultureInfo.InvariantCulture, "{0}/API/Reward/?eventId={1}", baseUrl, eventID);
             string rewardString = "1";
             byte[] reward = System.Text.Encoding.ASCII.GetBytes(rewardString);
             response = wc.UploadData(rewardUri, "POST", reward);
