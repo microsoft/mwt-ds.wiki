@@ -17,4 +17,4 @@ HOWTOs:
 
 [[API Reference]]
 
-Other pages are in the sidebar.
+Other pages are accessible via the sidebar.
