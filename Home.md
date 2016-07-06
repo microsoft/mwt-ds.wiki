@@ -1,6 +1,6 @@
-Welcome to the Multiworld Testing Decision Service Wiki.  Follow the links below to get started:
+Welcome to the [Multiworld Testing Decision Service](https://aka.ms/mwt) Wiki!  Contributions welcome!
 
-[[Decision Service Tutorials|Tutorial]]: Quickest way to learn about using the [MWT Decision Service](https://aka.ms/mwt).
+**First-time users** should start with the **[[Decision Service Tutorials|Tutorial]]**: Quickest way to learn about using the MWT Decision Service
 
 [[Troubleshooting Guide]]
 
@@ -15,4 +15,4 @@ HOWTOs:
 
 [[API Reference]]
 
-Click on other pages in the sidebar for more information. Contributions to this Wiki are welcome.
+Click on the other pages in the sidebar for more information.
