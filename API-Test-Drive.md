@@ -2,4 +2,4 @@ A deployed instance of the Decision Service contains a Test Drive page in the Ma
 
 1. Visit the Management Center by navigating to the [Azure portal](http://portal.azure.com). If you're unsure how to find it, see our [[FAQ List]].
 1. Click on "API Test Drive" on the top navigation bar
-1. If you have not seen the test drive before, click on "Guide" to follow a short tutorial which walks through a sample news recommendation scenario.
+1. If you have not seen the test drive before, click on "Guide" to follow a short tutorial which walks through a sample news recommendation scenario. **Note**: in the test drive, an upvote corresponds to a reward of 1 and downvote is 0. 
