@@ -11,7 +11,7 @@ Solution: Run IE as administrator and/or check the “Enable DOM Storage” box 
 
 ### Deployment fails with a 'Conflict' error message for the Management Center resource.  
 
-Solution: Retry.  
+Solution: This is a known issue in our deployment process and should be fixed with a retry.  
 
 ### Deployment fails because 'The location constraint is not valid'.
 
