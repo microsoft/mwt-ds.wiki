@@ -1,8 +1,23 @@
+# Known Issues
+
+In some cases, the Azure services we rely on may themselves be down. This is not a problem with the Decision Service itself. Please retry your deployment at a later time; if the problem persists, please open an issue [here](https://github.com/Microsoft/mwt-ds/issues).
+
+
+### "HTML5 Storage Disabled" in Internet Explorer (IE)
+
+Cause: A limitation of certain versions of IE.  
+
+Solution: Run IE as administrator and/or check the “Enable DOM Storage” box in IE tools/Internet Options/Advanced/Security/.
+
+### Deployment fails because 'The location constraint is not valid'.
+
+Cause: Your Azure subscription does not have the rights to deploy one or more of the Decision Service components in your chosen region.
+
+Solution: Retry in a different region, or open an Azure ticket to request additional account privileges.
 ### After clicking Deploy To Azure, I get redirected to the Azure portal page but nothing shows up, what to do?
 The portal sometimes fails to open our deployment template, simply retrying should fix this.
 
-### Known issues with deployment:
-In some cases, the Azure services we rely on may themselves be down. This is not a problem with the Decision Service itself. Please retry your deployment at a later time; if the problem persists, please open an issue [here](https://github.com/Microsoft/mwt-ds/issues).
+# Other FAQs
 
 ### Where can I find the Management Center?
 
