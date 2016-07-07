@@ -1,4 +1,4 @@
-If this is the first time you're using the system, follow the links below to get started:
+To deploy and test the Decision Service, follow the links below to get started:
 
 1. [[How to deploy the Decision Service |Deploy a Decision Service]]
 2. [[Take your service for a test drive |API Test Drive]]		
