@@ -3,10 +3,13 @@ Here is a brief overview of how to deploy a Decision Service in your own Azure S
 1. Go to the [DS Home Page](http://aka.ms/mwt).
 2. Click on "Deploy To Azure". You will be redirected to the Azure Portal and prompted with a blade titled "Custom deployment" as shown below.  
 ![starting deployment](https://raw.githubusercontent.com/Microsoft/mwt-ds/master/images/StartDeployment.jpg)  
-Tip: Click on the tooltip button next to each parameter to view its description.  
+Tip: Click on the tooltip button (i) next to each parameter to view its description.  
 For advanced users who want to customize the deployment further, the code can be found on our Github repository.  
 3. Fill out the parameter values for your application, accept the terms, and click Create.  
-VERY IMPORTANT: Do NOT try to "Use existing" Resource Group. Always select a new one. Otherwise, your deployment is likely to fail.  
+      * **IMPORTANT**: Do NOT try to "Use existing" Resource Group. Always select a new one. Otherwise, your deployment is likely to fail.  
+      * Enter a unique name for the new resource group. When creating _multiple_ resource groups, a consistent naming scheme is advisable.
+      * In the "legal terms" blade, the "Purchase" button just means "Accept". In particular, if a free Azure subscription is used, no charges will result. 
+      * **IMPORTANT**: Only use "Resource group locations" that are supported by your Azure subscription. Otherwise, the deployment is likely to fail. 
 4. After clicking Create, Azure portal will validate parameters and submit the actual deployment. To track progress, click on the "Deployment started ..." link as shown below. (Note: we are aware that there are some existing issues with deployment, usually redeploying would resolve these. In particular, if you encounter an error during provisioning with the status of "Conflict" and a message relating to "UpdateSiteSourceControl" or "Bad Gateway", retrying should help.)  
 ![deployment started](https://raw.githubusercontent.com/Microsoft/mwt-ds/master/images/deploy-track.jpg) You will need to click Refresh in the top navigation menu of the Deployment panel to see progress.
 5. Alternatively, you can also check the status of deployment through the Resource Group itself. On the left hand side menu, click Resource Groups and choose the one you named earlier.  
