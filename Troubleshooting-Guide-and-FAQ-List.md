@@ -1,6 +1,6 @@
 # Known Issues
 
-In some cases, the Azure services we rely on may themselves be down. This is not a problem with the Decision Service itself. Please retry your deployment at a later time; if the problem persists, please open an issue [here](https://github.com/Microsoft/mwt-ds/issues).
+In some cases, the Azure services we rely on may themselves be down. This is not a problem with the Decision Service itself. Please retry your deployment at a later time; if the problem persists, please open an issue [here](https://github.com/Microsoft/mwt-ds/issues) if one does not already exist. Our Github issues page is also a good source for finding potential solutions to your problem.
 
 
 ### "HTML5 Storage Disabled" in Internet Explorer (IE)
@@ -8,6 +8,10 @@ In some cases, the Azure services we rely on may themselves be down. This is not
 Cause: A limitation of certain versions of IE.  
 
 Solution: Run IE as administrator and/or check the “Enable DOM Storage” box in IE tools/Internet Options/Advanced/Security/.
+
+### Deployment fails with a 'Conflict' error message for the Management Center resource.  
+
+Solution: Retry.  
 
 ### Deployment fails because 'The location constraint is not valid'.
 
