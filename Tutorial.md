@@ -1,9 +1,10 @@
-To use the Decision Service you must learn how to do 3 things:
+If this is the first time you're using the system, follow the links below to get started:
 
-1. [[Create your own instance of the Decision Service|Deploy a Decision Service]].
-2. Interact with your Decision Service  
-   * [[via HTTP|Interact via HTTP]] (language-independent, but subject to network delays)  
-   or  
-   * [[by linking the client library to your application|Client Library Tutorial]] (super low latency, but requires C#)  
-3. [[Delete your instance|Cleaning Up]], to save money, conserve your quota, and avoid wasting resources.
+1. [[How to deploy the Decision Service |Deploy a Decision Service]]
+2. [[Take your service for a test drive |API Test Drive]]		
+3. Once you are ready for integration, the service has two entry points where data can be sent to: [[Client Library |Client Library Tutorial]] or [[Web Service Endpoint |Interact via HTTP]]		
+4. View our [[API Reference]]		
+5. View the [[Troubleshooting Guide and FAQ List]]
+
+Finally, if for some reason the DS instance needs to be deleted (e.g. no longer needed or just trying out the system), you can [[delete your instance|Cleaning Up]].
 
