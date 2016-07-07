@@ -13,8 +13,6 @@ HOWTOs:
 * [[How to Extract your model|Extract a Model]] for experimentation outside of the DS
 * [[How to Delete your instance|Cleaning Up]] to save money, conserve your quota, etc.
 
-[[FAQ List]]
-
 [[API Reference]]
 
 Other pages are accessible via the sidebar.
