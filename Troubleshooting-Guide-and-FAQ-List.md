@@ -15,9 +15,9 @@ Solution: This is a known issue in our deployment process and should be fixed wi
 
 ### Deployment fails because 'The location constraint is not valid'.
 
-Cause: Your Azure subscription does not have the rights to deploy one or more of the Decision Service components in your chosen region.
+Cause: Your Azure subscription does not have the rights to deploy one or more of the Decision Service components in your chosen region. In particular, we make use of the "Classic Cloud Service" resource which by default is not always supported in all regions.
 
-Solution: Retry in a different region, or open an Azure ticket to request additional account privileges.
+Solution: Retry in a different region, or open an Azure ticket to request additional account privileges. An alternative way to find out which region you have access to is to manually create a new Classic Cloud Service: In Azure portal, click on New -> Cloud service (classic) and select a location. If the location is not supported, you will get a red exclamation mark.
 ### After clicking Deploy To Azure, I get redirected to the Azure portal page but nothing shows up, what to do?
 The portal sometimes fails to open our deployment template, simply retrying should fix this.
 
