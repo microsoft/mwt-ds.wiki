@@ -24,4 +24,4 @@ The Decision Service trains new models via [Vowpal Wabbit](https://github.com/Jo
     var myPolicy = new MyPolicy();
     int chosenAction = service.ChooseAction(key, context, myPolicy);
 
-Build Prerequisites: Visual Studio 2013 or Visual Studio 2015.
+Build Prerequisites: Visual Studio 2015.
