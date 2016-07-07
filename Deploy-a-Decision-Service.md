@@ -1,4 +1,4 @@
-Here is a brief overview of how to deploy a Decision Service in your own Azure Subscription. Please see the [MWT White Paper](https://github.com/Microsoft/mwt-ds/raw/master/images/MWT-WhitePaper.pdf) for more information on MWT concepts and terminology.
+Here is a brief overview of how to deploy a Decision Service in your Azure Subscription. Please see the [MWT White Paper](https://github.com/Microsoft/mwt-ds/raw/master/images/MWT-WhitePaper.pdf) for more information on MWT concepts and terminology.
 
 1. Go to the [DS Home Page](http://aka.ms/mwt).
 2. Click on "Deploy To Azure". You will be redirected to the Azure Portal and prompted with a blade titled "Custom deployment" as shown below.  
