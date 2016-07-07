@@ -1,5 +1,5 @@
-A deployed instance of the Decision Service contains a Test Drive page in the Management Center where you can follow a guided demo and submit actual data through the system. The Test Drive page also contains a real-time graph indicating how well the system is learning your preference. It serves as a quick introduction to the service as well as a verification that your deployment is working properly. To access this page, follow the below steps:  
+A deployed instance of the Decision Service contains a Test Drive page in the Management Center, where you can follow a guided demo and push actual data through the system. The Test Drive page also contains a real-time graph indicating how well the system is learning. It serves as a quick introduction to the service as well as a verification that your deployment is working properly. To access this page, follow the below steps:  
 
-1. Visit the Management Center by navigating to the [Azure portal](http://portal.azure.com). If you're unsure how to find it, see our [[FAQ List]].
-1. Click on "API Test Drive" on the top navigation bar
-1. If you have not seen the test drive before, click on "Guide" to follow a short tutorial which walks through a sample news recommendation scenario. **Note**: in the test drive, an upvote corresponds to a reward of 1 and downvote is 0. 
+1. Visit the Management Center by navigating to the [Azure portal](http://portal.azure.com). If you're unsure how to find it, see our [[Troubleshooting Guide and FAQ List]].
+1. Click on "API Test Drive" in the top navigation bar.
+1. If you have not seen the test drive before, click on "Guide" to follow a short tutorial which walks through a sample news recommendation scenario. **Note**: in the test drive, an upvote corresponds to a reward of 1 and a downvote to a reward of 0. 
