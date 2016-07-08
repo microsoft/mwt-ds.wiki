@@ -4,7 +4,7 @@ There are many kinds of documentation here:
 
 **First-time users** should start with the **[[Decision Service Tutorials|Tutorial]]**.
 
-[[Troubleshooting Guide and FAQ]]
+[[Troubleshooting Guide and FAQ List]]
 
 [MWT White Paper](https://github.com/Microsoft/mwt-ds/raw/master/images/MWT-WhitePaper.pdf): Methodology;  system design; how to make the DS fit your application; past deployments; experimental evaluation; ....
 
