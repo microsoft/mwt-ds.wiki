@@ -6,5 +6,5 @@ To deploy and test the Decision Service, follow the links below to get started:
 4. View our [[API Reference]]		
 5. View the [[Troubleshooting Guide and FAQ List]]
 
-Finally, if for some reason the DS instance needs to be deleted (e.g. no longer needed or just trying out the system), you can [[delete your instance|Cleaning Up]].
+Finally, if/when your DS instance needs to be deleted (e.g. no longer needed or just trying it out), you can [[delete your instance|Cleaning Up]].
 
