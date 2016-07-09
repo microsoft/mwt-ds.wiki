@@ -23,7 +23,7 @@ The portal sometimes fails to open our deployment template, simply retrying shou
 
 # Other FAQs
 
-### Where can I find the Management Center?
+### Where can I find my deployed Management Center?
 
 1. Go to the Azure portal at https://portal.azure.com .
 1. Click on Resource Groups in the left navigation menu.
@@ -47,8 +47,6 @@ If you happen to be in the Deployment panel, you can also click on the Managemen
 1. Click on Settings to open the settings tab, then click on Deployment Source.
 1. Click on Sync, this will trigger a pull from github and redeploy of the website.
 
-### How many features/actions can I have?
-
 ### What are the parts of a default deployment, and how much do they cost?
 An uncustomized instance of the Decision Service (DS) includes the following Azure resources:
 * [Storage Account](https://azure.microsoft.com/en-us/pricing/details/storage/)
@@ -58,6 +56,8 @@ An uncustomized instance of the Decision Service (DS) includes the following Azu
 * [1 Basic Web App service to host the Management Console and expose an HTTP endpoint](https://azure.microsoft.com/en-us/pricing/details/app-service/)
 
 There are many ways to get a [free subscription on Azure](https://azure.microsoft.com/en-us/free/).  For non-free subscriptions, an uncustomized deployment costs around $0.20 per hour.
+
+### How many features/actions can I have?
 
 ### How do I warm-start a model with a set of pre-existing examples?
 
