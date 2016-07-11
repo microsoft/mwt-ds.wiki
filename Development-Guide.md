@@ -8,3 +8,10 @@ For local development use  [[DownloadServiceConfiguration.ps1|https://github.com
 
 # Management Center
 For local development use [[DownloadAppSettings.ps1|https://github.com/Microsoft/mwt-ds/blob/master/mc/DownloadAppSettings.ps1]] to get a replica of settings from a deployed management center.
+
+# Unit Tests
+Unit tests are prioritized using [[[Priority]|https://msdn.microsoft.com/en-us/library/microsoft.visualstudio.testtools.unittesting.priorityattribute.aspx]] attribute. 
+
+* Priority(0): run as part of continuous integration. Fast test, not requiring mockup HTTP server.
+* Priority(1): run as part of continuous integration. Slow test, requiring mockup HTTP server.
+* Priority(2): run as part of nightly build. Very slow test, performing provisioning.
