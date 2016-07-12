@@ -15,4 +15,4 @@ HOWTOs:
 
 [[API Reference]]
 
-Other pages are accessible via the sidebar.
+Other pages are accessible via the sidebar. If help is still needed, visit our [Gitter chatroom](https://gitter.im/Microsoft/mwt-ds).
