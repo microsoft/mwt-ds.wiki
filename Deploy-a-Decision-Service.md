@@ -2,10 +2,12 @@ Here is a brief overview of how to deploy a Decision Service in your Azure Subsc
 
 1. Go to the [DS Home Page](http://aka.ms/mwt).
 2. Click on "Deploy To Azure". You will be redirected to the Azure Portal and prompted with a blade titled "Custom deployment" as shown below.  
+  
 ![starting deployment](https://raw.githubusercontent.com/Microsoft/mwt-ds/master/images/StartDeployment.jpg)  
+  
 Tip: Click on the tooltip button (i) next to each parameter to view its description.  
 For advanced users who want to customize the deployment further, the code can be found on our Github repository.  
-3. Fill out the parameter values for your application, accept the terms, and click Create.  
+3. Fill out the parameter values for your application, accept the terms, and click Create. Also make sure to check the "Pin to Dashboard" option so that you can more easily observe deployment progress.  
       * **IMPORTANT**: Only use "Resource group locations" that your Azure subscription has access to. Otherwise, the deployment is likely to fail. See our FAQ for known issues with deployment related to location. Typically, if you encounter a failure of this type, choosing a different location should work.
       * **IMPORTANT**: Do NOT try to "Use existing" Resource Group. Always select a new one. Otherwise, your deployment is likely to fail.  
       * Enter a unique name for the new resource group. When creating _multiple_ resource groups, a consistent naming scheme is advisable.
