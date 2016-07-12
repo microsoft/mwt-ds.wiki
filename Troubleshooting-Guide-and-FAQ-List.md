@@ -28,7 +28,7 @@ The portal sometimes fails to open our deployment template, simply retrying shou
 1. Go to the Azure portal at https://portal.azure.com .
 1. Click on Resource Groups in the left navigation menu.
 1. Find the resource group under which you deployed, and click on it.
-1. In the list of resources, find and click on the Management Center named mc-{RG}*, where {RG} is the name of your resource group.
+1. In the list of resources, find and click on the Management Center named **mc-***, where * is the unique string generated during deployment.
 1. Click on Browse to open the website or copy and paste the URL displayed.
 
 ### Where can I find the password for my deployed management center?
@@ -36,7 +36,7 @@ The portal sometimes fails to open our deployment template, simply retrying shou
 1. Go to the Azure portal at https://portal.azure.com .
 1. Click on Resource Groups in the left navigation menu.
 1. Find the resource group under which you deployed, and click on it.
-1. In the list of resources, find and click on the Management Center named mc-{RG}*, where {RG} is the name of your resource group.
+1. In the list of resources, find and click on the Management Center named **mc-***, where * is the unique string generated during deployment.
 1. In the settings, under General, click on Application Settings.
 1. Under App settings, you will see the Password.
 
