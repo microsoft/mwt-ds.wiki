@@ -9,10 +9,6 @@ Cause: A limitation of certain versions of IE.
 
 Solution: Run IE as administrator and/or check the “Enable DOM Storage” box in IE tools/Internet Options/Advanced/Security/.
 
-### Deployment fails with a 'Conflict' error message for the Management Center resource.  
-
-Solution: This is a known issue in our deployment process and should be fixed with a retry.  
-
 ### Deployment fails because 'The location constraint is not valid'.
 
 Cause: Your Azure subscription does not have the rights to deploy one or more of the Decision Service components in your chosen region. In particular, we make use of the "Classic Cloud Service" resource which by default is not always supported in all regions.
