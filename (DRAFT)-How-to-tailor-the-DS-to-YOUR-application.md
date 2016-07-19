@@ -25,7 +25,15 @@ Finally, we need the _stationarity interval_: the time interval during which a t
 
 To summarize, one should be able to fill in the last column in the following table:
 
-TABLE 2
+                         | **SimpleNews**            | Your APP
+---------------------------------------------------------------------------------
+#features                | 3                         |
+#actions                 | 4 news topics             |
+Typical delay            | 5 sec                     |
+Date rate                | 100 users/sec             |
+Rare event frequency     | typical click prob. 2-5%  |
+Stationarity interval    | one week                  |
+
 
 A good rule-of-thumb is that for a successful application of the Decision Service the stationarity interval should be much larger than the typical delay, and moreover we should have
 
