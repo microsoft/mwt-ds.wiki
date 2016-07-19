@@ -1,6 +1,3 @@
-
-Making our machine learning methodology suitable for YOUR application system
-
 ## Running Example
 
 Our running example is optimization of a news website. While it is based on a successful product deployment, we ignore some real-life complications for the sake of clarity. Thus, let us consider a very simple news website, henceforth called **SimpleNews**, which displays exactly one headline to each user. When a user arrives, some information is available pertaining to the interaction with this particular user, e.g., age, gender, geolocation, time of day, and possibly much more; such information is summarily called the _context_. The website chooses a news topic (e.g., politics, sports, tech, etc.), possibly depending on the context, and the top headline for the chosen topic is displayed. The website's goal is to maximize the number of clicks on the headlines that it displays. For this example, we are only concerned with the choice of news topic: that is, we want to pick a news topic whose top headline is most likely to be clicked on for a given context.
