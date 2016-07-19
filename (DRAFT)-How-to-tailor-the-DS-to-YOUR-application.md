@@ -13,7 +13,13 @@ One needs to decide what contexts, decisions, and rewards mean in your APP:
 - The _reward_ must be observable by APP not too long after the action is chosen. The total reward collected over time should provide a good proxy for the ``true" long-term objective of APP, such as long-term user satisfaction.
 Once the model is chosen, one should be able to fill in the following table:
 
-TABLE
+                         | SimpleNews                     | Your App
+-------------------------|--------------------------------------
+Context                  |{gender, location, time-of-day} |
+Decision                 |a news topic to display         |
+Feasible actions         |{politics, sports, tech, arts}  |
+Action-specific features |none                            | 
+Reward                   |1 if clicked, 0 otherwise       | 
 
 There can be multiple possible ways to define these notions for a given APP: to wit, which features to include in the context and (if applicable) in each action's feature vector, and how to represent these features numerically; what exactly is the decision that we want to optimize; how to synthesize the “reward" from the available observations. Such issues arise in many applications of machine learning; they are usually application-specific, and do not have generic, easy-to-describe solutions. (We describe how these issues are resolved in a specific application in the white paper.)
 Consider **SimpleNews** to illustrate how the semantics of the decision, outcome and reward can be non-trivial. For example, **SimpleNews** can be modified so that actions correspond to news articles, rather than news topics, and the decision in each experimental unit consists of choosing a slate of news articles. The reward might distinguish between clicks on different articles in the slate, and depend on other information such as dwell time. 
