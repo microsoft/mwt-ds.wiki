@@ -25,8 +25,8 @@ Finally, we need the _stationarity interval_: the time interval during which a t
 
 To summarize, one should be able to fill in the last column in the following table:
 
-                         | **SimpleNews**            | Your APP
----------------------------------------------------------------------------------
+                         | **SimpleNews**            |      Your APP      
+-------------------------|---------------------------|-----------------------------
 #features                | 3                         |
 #actions                 | 4 news topics             |
 Typical delay            | 5 sec                     |
