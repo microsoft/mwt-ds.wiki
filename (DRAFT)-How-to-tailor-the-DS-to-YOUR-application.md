@@ -45,6 +45,6 @@ Stationarity interval    | one week                  |
 
 A good rule-of-thumb is that for a successful application of the Decision Service the stationarity interval should be much larger than the typical delay, and moreover we should have
 
-  StatInterval x DataRate x RareEventsFreq >> #actions * # features
+  **StatInterval** x **DataRate** x **RareEventsFreq** >> **#actions** x **#features**
 
 The left-hand side is simply the number of rare events in the timescale, and the right-hand side characterizes the complexity of the learning problem.  This rule is for the default linear representation of policies, with other representations potentially requiring more or less events while yielding more or less benefit.
