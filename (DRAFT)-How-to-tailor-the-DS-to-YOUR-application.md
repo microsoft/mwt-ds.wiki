@@ -4,13 +4,14 @@ Our running example is optimization of a news website. While it is based on a su
 
 ## Modeling the problem
 
-The interactions between your application system (_APP_) and its users should be interpreted as a sequence of small interactions with individual users, possibly overlapping in time. Each small interaction should follow a simple template: observe a _context_, make a _decision_, choosing from the available alternatives, and observe the _reward_ for this decision. The meaning of contexts, decisions and rewards should be consistent throughout. An interaction fitting this template is called an experimental unit. APP's objective (as far as the Decision Service is concerned) is to choose actions so as to maximize reward.
+The interactions between your application system (_APP_) and its users should be interpreted as a sequence of small interactions with individual users, possibly overlapping in time. Each small interaction should follow a simple template: observe a _context_, make a _decision_, choosing from the available alternatives, and observe the _outcome_ of this decision. The meaning of contexts, decisions and outcomes should be consistent throughout. An interaction fitting this template is called an experimental unit. APP's objective (as far as the Decision Service is concerned) is to optimize the decision for a given context so as to bring about the most desirable outcome.
 
 One needs to decide what contexts, decisions, and rewards mean in your APP:
 
 - The _context_ should encompass the properties of the current user and/or task to be accomplished, and must be known to APP. It can describe complicated objects such as a webpage (e.g., to place an ad on). The context is typically represented as a feature vector.
 - The _decision_ must be controlled by APP. Typically the decision is to choose an action among a set of feasible actions. (However, in some applications the decision can have a more complicated semantics, such as choosing a _slate_ of actions.) The set of feasible actions should be known: either fixed in advance or specified by the context. It is often useful to describe actions with features of their own, a.k.a. _action-specific features_.
-- The _reward_ must be observable by APP not too long after the action is chosen. The total reward collected over time should provide a good proxy for the ``true" long-term objective of APP, such as long-term user satisfaction.
+- The _outcome_ must be observable by APP not too long after the action is chosen. The outcome (perhaps jointly with the context) should define a _reward_: the short-term objective to be optimized.  The total reward collected over time should provide a good proxy for the ``true" long-term objective of APP, such as long-term user satisfaction.
+
 Once the model is chosen, one should be able to fill in the following table:
 
                          | SimpleNews                      | Your APP
