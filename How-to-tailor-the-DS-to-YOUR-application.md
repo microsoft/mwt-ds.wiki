@@ -6,12 +6,12 @@ Our running example is optimization of a news website. While it is based on a su
 
 ### Modeling the problem
 
-The interactions between your application system (_APP_) and its users should be interpreted as a sequence of small interactions with individual users, possibly overlapping in time. Each small interaction should follow a simple template: observe a _context_, make a _decision_, choosing from the available alternatives, and observe the _outcome_ of this decision. The meaning of contexts, decisions and outcomes should be consistent throughout. An interaction fitting this template is called an experimental unit. APP's objective (as far as the Decision Service is concerned) is to optimize the decision for a given context so as to bring about the most desirable outcome.
+The interactions between your application system (_APP_) and its users should be interpreted as a sequence of small interactions with individual users, possibly overlapping in time. Each small interaction should follow the template: observe a _context_, make a _decision_ by choosing from the available alternatives, and observe the _outcome_ of this decision. The meaning of contexts, decisions and outcomes should be consistent throughout. An interaction fitting this template is called an experimental unit. APP's objective (as far as the Decision Service is concerned) is to optimize the decision for a given context so as to bring about the most desirable outcome.
 
 One needs to decide what contexts, decisions, and rewards mean in your APP:
 
 - The _context_ should encompass the properties of the current user and/or task to be accomplished, and must be known to APP. It can describe complicated objects such as a webpage (e.g., to place an ad on). The context is typically represented as a feature vector.
-- The _decision_ must be controlled by APP. Typically the decision is to choose an action among a set of feasible actions. (However, in some applications the decision can have a more complicated semantics, such as choosing a _slate_ of actions.) The set of feasible actions should be known: either fixed in advance or specified by the context. It is often useful to describe actions with features of their own, a.k.a. _action-specific features_.
+- The _decision_ must be controlled by APP. Typically the decision is to choose an action among a set of allowed actions. (However, in some applications the decision can have a more complicated semantics, such as choosing a _slate_ of actions.) The set of allowed actions should be known: either fixed in advance or specified by the context. It is often useful to describe actions with features of their own, a.k.a. _action-specific features_.
 - The _outcome_ must be observable by APP not too long after the action is chosen. The outcome (perhaps jointly with the context) should define a _reward_: the short-term objective to be optimized.  The total reward collected over time should provide a good proxy for the ``true" long-term objective of APP, such as long-term user satisfaction.
 
 Once the model is chosen, one should be able to fill in the following table:
@@ -20,7 +20,7 @@ Once the model is chosen, one should be able to fill in the following table:
 -------------------------|---------------------------------|-----------
 Context                  | {gender, location, time-of-day} |
 Decision                 | a news topic to display         |
-Feasible actions         | {politics, sports, tech, arts}  |
+Allowed actions         | {politics, sports, tech, arts}  |
 Action-specific features | none                            | 
 Outcome                  | click or no click within 20 sec | 
 Reward                   | 1 if clicked, 0 otherwise       | 
@@ -31,8 +31,8 @@ Consider **SimpleNews** to illustrate how the semantics of the decision, outcome
 
 ### Scale and feasibility
 
-To estimate the scale and feasibility of the learning problem, one needs to estimate a few parameters: the number of features (\#features) and the number of feasible actions (\#actions) in a typical experimental unit, a typical delay between making a decision and observing the corresponding outcome, and the _data rate_: the number of experimental units per second (say). If the outcome may include a rare event whose frequency is crucial to estimate --- e.g., clicks are typically rare compared to non-clicks, --- then we also need a rough estimate of this frequency.
-Finally, we need the _stationarity interval_: the time interval during which a typical experimental unit does not change too much. We are interested in several properties: which contexts are likely to arrive, what are the feasible actions, and what are the expected rewards. More specifically, two things should not change significantly during the timescale: the distribution of arriving contexts (where a context includes the set of feasible actions and, if applicable, their features), and the expected rewards for each context-action pair. In the **SimpleNews** example, this corresponds to the distribution of arriving user profiles and the click probability for the top headline (for a given news topic, when presented to a typical user with a given user profile).
+To estimate the scale and feasibility of the learning problem, one needs to estimate a few parameters: the number of features (\#features) and the number of allowed actions (\#actions) in a typical experimental unit, a typical delay between making a decision and observing the corresponding outcome, and the _data rate_: the number of experimental units per second (say). If the outcome may include a rare event whose frequency is crucial to estimate --- e.g., clicks are typically rare compared to non-clicks, --- then we also need a rough estimate of this frequency.
+Finally, we need the _stationarity interval_: the time interval during which a typical experimental unit does not change too much. We are interested in several properties: which contexts are likely to arrive, what are the allowed actions, and what are the expected rewards. More specifically, two things should not change significantly during the interval: the distribution of arriving contexts (where a context includes the set of allowed actions and, if applicable, their features), and the expected rewards for each context-action pair. In the **SimpleNews** example, this corresponds to the distribution of arriving user profiles and the click probability for the top headline (for a given news topic, when presented to a typical user with a given user profile).
 
 To summarize, one should be able to fill in the last column in the following table:
 
@@ -50,4 +50,4 @@ A good rule-of-thumb is that for a successful application of the Decision Servic
 
   **StatInterval** x **DataRate** x **RareEventsFreq** >> **#actions** x **#features**
 
-The left-hand side is simply the number of rare events in the timescale, and the right-hand side characterizes the complexity of the learning problem.  This rule is for the default linear representation of policies, with other representations potentially requiring more or less events while yielding more or less benefit.
+The left-hand side is the frequency of rare events, and the right-hand side characterizes the complexity of the learning problem.  This rule is for the default linear representation of policies, with other representations potentially requiring more or less events while yielding more or less benefit.
