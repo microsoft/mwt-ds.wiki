@@ -1,4 +1,4 @@
-(Adapted from Section 2 of the [MWT White Paper](https://github.com/Microsoft/mwt-ds/raw/master/images/MWT-WhitePaper.pdf)
+(Adapted from Section 2 of the [MWT White Paper](https://github.com/Microsoft/mwt-ds/raw/master/images/MWT-WhitePaper.pdf).)
 
 ### Running Example
 
