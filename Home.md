@@ -9,6 +9,7 @@ There are many kinds of documentation here:
 [MWT White Paper](https://github.com/Microsoft/mwt-ds/raw/master/images/MWT-WhitePaper.pdf): Methodology;  system design; how to make the DS fit your application; past deployments; experimental evaluation; ....
 
 HOWTOs:
+* [[How to tailor the DS to YOUR application]]
 * [[How to Track competing predictions|Dashboard]] in real time.
 * [[How to Extract your model|Extract a Model]] for experimentation outside of the DS
 * [[How to Delete your instance|Cleaning Up]] to save money, conserve your quota, etc.
