@@ -42,18 +42,18 @@ The next piece of information to encode is the URL to which the POST will be sen
 Now it's time to encode the context. Here is a JSON encoding of a simple example that uses action-dependent features:
 
             { 
-                Age: 25, 
-                Location: "New York",
+                "Age": 25, 
+                "Location": "New York",
                 _multi: 
                     [
-                        { Topic: 1}, 
-                        { Topic: 2}
+                        { "Topic": 1}, 
+                        { "Topic": 2}
                     ]
             }
             
 This example has 2 shared feature types (Age and Location), and one action-dependent feature type (Topic). And here is some code to encode this context for a POST.
 
-            string contextString = "{ Age: 25, Location: \"New York\", _multi: [{ Topic: 1}, { Topic: 2}]}";
+            string contextString = "{ \"Age\": 25, Location: \"New York\", _multi: [{ \"Topic\": 1}, { \"Topic\": 2}]}";
             byte[] context = System.Text.Encoding.ASCII.GetBytes(contextString);
             
 As shown above, you must convert the string to a byte array, because that is the parameter type expected by the method that we will now use to send the POST:
