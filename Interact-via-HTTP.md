@@ -33,7 +33,7 @@ Both POST requests must carry the password (=web service token) in their header.
             var wc = new WebClient();
             wc.Headers.Add("auth", myPassword);
             
-The next piece of information to encode is the URL to which the POST will be sent. For sending the context (1st POST), the web service address must be appended with a '/' followed by the decision type. For the present purposes, the decision type is always 'Ranker'. For example, if your web service address is http://app123-mc-jvj7wdddvsdwe.azurewebsites.net, then you can encode it like this:
+The next piece of information to encode is the URL to which the POST will be sent. For sending the context (1st POST), the web service address must be appended with a '/' followed by the decision type. For the present purposes, the decision type is always 'Ranker'. For example, if your management center url is http://app123-mc-jvj7wdddvsdwe.azurewebsites.net, then you can encode it like this:
 
             readonly string baseUrl = "http://app123-mc-jvj7wdddvsdwe.azurewebsites.net";
             readonly string contextType = "Ranker";
