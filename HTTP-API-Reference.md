@@ -7,7 +7,7 @@ Request type: POST
 
 URL:
 
-        https://{base}/API/{decType}
+        https://{management center url}/API/{decType}
 
 where decType is a decision type.  The 2 possible decision types are 'Ranker' and 'Policy'.  
 If the decision type is 'Ranker', then the body is expected to have _multi features, and the return type is an array of ints.
