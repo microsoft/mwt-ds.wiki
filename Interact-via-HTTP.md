@@ -68,7 +68,7 @@ We are now ready to unpack the response:
             int topAction = (int)actions[0];
             
 Of course, you can also look at other elements of the array if you are interested in the complete ranking rather than just the top action.
-To function properly, the DS must receieve a reward POST for every context POST. The URL for sending the reward is the web service address, appended with '/Reward/?eventId=', followed by the event ID. You can extract the event ID from the reponse to the 1st POST and encode the reward URL as follows:
+To function properly, the DS must receieve a reward POST for every context POST. The URL for sending the reward is the web service address, appended with '/Reward/?eventId=', followed by the event ID. You can extract the event ID from the response to the 1st POST and encode the reward URL as follows:
 
             string eventID = (string)jobj["EventId"];
             string rewardUri = string.Format(CultureInfo.InvariantCulture, "{0}/API/Reward/?eventId={1}", baseUrl, eventID);
@@ -96,7 +96,7 @@ And that's it! For your convenience, here is all of the above code collected tog
             // send context
             readonly string contextType = "Ranker";
             string contextUri = string.Format(CultureInfo.InvariantCulture, "{0}/API/{1}", baseUrl, contextType);
-            string contextString = "{ Age: 25, Location: \"New York\", _multi: [{ Topic: 1}, { Topic: 2}]}";
+            string contextString = "{ \"Age\": 25, \"Location\": \"New York\", _multi: [{ \"Topic\": 1}, { \"Topic\": 2}]}";
             byte[] context = System.Text.Encoding.ASCII.GetBytes(contextString);
             var response = wc.UploadData(contextUri, "POST", context);
 
