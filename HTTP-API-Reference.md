@@ -60,4 +60,4 @@ Required headers:
 Body:
 
 A single floating-point number and nothing else.
-In general the system allows to ingest arbitrary reward, but users have to adapt the Azure Stream Analytics Join Query. As an example one could send reward strings (e.g. "click") and use ASA SQL to map it to a float.
+In general the system allows to ingest arbitrary reward, but users have to adapt the Azure Stream Analytics Join Query. As an example one could send reward strings (e.g. "click") and use [[Azure Stream Analytics (ASA) SQL|https://msdn.microsoft.com/en-us/library/azure/dn834998.aspx?f=255&MSPPError=-2147217396]] to map it to a float.
