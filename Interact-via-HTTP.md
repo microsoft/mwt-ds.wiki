@@ -46,14 +46,14 @@ Now it's time to encode the context. Here is a JSON encoding of a simple example
                 "Location": "New York",
                 _multi: 
                     [
-                        { "Topic": 1}, 
-                        { "Topic": 2}
+                        { "Topic": "Politics"}, 
+                        { "Topic": "Technology"}
                     ]
             }
             
-This example has 2 shared feature types (Age and Location), and one action-dependent feature type (Topic). And here is some code to encode this context for a POST.
+This example has 2 shared feature types (Age and Location), and one action-dependent feature type (Topic). **Note**: In the _multi array above, Decision Service will detect 2 actions where "Topic": "Politics" is action 1 and "Topic": "Technology" is action 2 according to their orders in the list. And here is some code to encode this context for a POST.
 
-            string contextString = "{ \"Age\": 25, Location: \"New York\", _multi: [{ \"Topic\": 1}, { \"Topic\": 2}]}";
+            string contextString = "{ \"Age\": 25, Location: \"New York\", _multi: [{ \"Topic\": "Politics"}, { \"Topic\": "Technology"}]}";
             byte[] context = System.Text.Encoding.ASCII.GetBytes(contextString);
             
 As shown above, you must convert the string to a byte array, because that is the parameter type expected by the method that we will now use to send the POST:
