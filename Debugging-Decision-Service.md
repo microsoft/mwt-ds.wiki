@@ -8,4 +8,4 @@ The Client Library has support for Development mode where various settings are c
 
 1. Context Reporting: When in Development mode, Decision Service will report all contexts received by the Client Library to Application Insights. These contexts are serialized to VW string format for manual inspection & debugging.  
 
-To enable this mode, see https://github.com/Microsoft/mwt-ds/blob/master/client/ClientDecisionServiceSample/Sample.cs#L44.
+To enable this mode, see the [Sample Code](https://github.com/Microsoft/mwt-ds/blob/master/client/ClientDecisionServiceSample/Sample.cs#L44).
