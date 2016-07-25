@@ -22,12 +22,12 @@ Body:
 Should be a JSON encoded context, with feature/value pairs, as in 
 
                { 
-                Age: 25, 
-                Location: "New York",
-                _multi: 
+                "Age": 25, 
+                "Location": "New York",
+                "_multi": 
                     [
-                        { Topic: 1}, 
-                        { Topic: 2}
+                        { "Topic": 1}, 
+                        { "Topic": 2}
                     ]
                 }
 
@@ -40,8 +40,8 @@ If the decision type (see above) is 'Policy', then there should NOT be a _multi 
 Decisions come back as the response to the context POST, along with an event ID, in a format that looks like this:
     
     {
-        Action:  [3,1,2,4],
-        EventId: "dd3rd8adf83kadf"
+        "Action":  [3,1,2,4],
+        "EventId": "dd3rd8adf83kadf"
     }
 
 If the decision type is 'Policy', then the Action will be a single integer instead of an array.
