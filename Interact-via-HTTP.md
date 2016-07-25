@@ -96,7 +96,7 @@ And that's it! For your convenience, here is all of the above code collected tog
             // send context
             readonly string contextType = "Ranker";
             string contextUri = string.Format(CultureInfo.InvariantCulture, "{0}/API/{1}", baseUrl, contextType);
-            string contextString = "{ \"Age\": 25, \"Location\": \"New York\", _multi: [{ \"Topic\": 1}, { \"Topic\": 2}]}";
+            string contextString = "{ \"Age\": 25, \"Location\": \"New York\", _multi: [{ \"Topic\": "Politics"}, { \"Topic\": "Technology"}]}";
             byte[] context = System.Text.Encoding.ASCII.GetBytes(contextString);
             var response = wc.UploadData(contextUri, "POST", context);
 
