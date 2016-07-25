@@ -19,7 +19,7 @@ Required headers:
 
 Body:
 
-Should be a JSON encoded context (see [[reference|https://github.com/JohnLangford/vowpal_wabbit/wiki/JSON]], with feature/value pairs, as in 
+Should be a JSON encoded context (see [[reference|https://github.com/JohnLangford/vowpal_wabbit/wiki/JSON]]), with feature/value pairs, as in 
 
                { 
                 "Age": 25, 
