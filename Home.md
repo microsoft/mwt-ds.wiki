@@ -10,9 +10,9 @@ There are many kinds of documentation here:
 
 HOWTOs:
 * [[How to tailor the DS to YOUR application]] (conceptually, in terms of machine learning)
-* [[How to Track competing predictions|Dashboard]] in real time.
-* [[How to Extract your model|Extract a Model]] for experimentation outside of the DS
-* [[How to Delete your instance|Cleaning Up]] to save money, conserve your quota, etc.
+* [[How to track competing predictions|Dashboard]] in real time.
+* [[How to extract your model|Extract a Model]] for experimentation outside of the DS
+* [[How to delete your instance|Cleaning Up]] to save money, conserve your quota, etc.
 
 [[API Reference]]
 
