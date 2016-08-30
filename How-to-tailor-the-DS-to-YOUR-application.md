@@ -27,7 +27,7 @@ Reward                   | 1 if clicked, 0 otherwise       |
 
 There can be multiple possible ways to define these notions for a given APP: to wit, which features to include in the context and (if applicable) in each action's feature vector, and how to represent these features numerically; what exactly is the decision that we want to optimize; how to synthesize the “reward" from the available observations. Such issues arise in many applications of machine learning; they are usually application-specific, and do not have generic, easy-to-describe solutions. (We describe how these issues are resolved in a specific application in Section 6 of the [MWT White Paper](https://github.com/Microsoft/mwt-ds/raw/master/images/MWT-WhitePaper.pdf).)
 
-Consider **SimpleNews** to illustrate how the semantics of the decision, outcome and reward can be non-trivial. For example, **SimpleNews** can be modified so that actions correspond to news articles, rather than news topics, and the decision in each experimental unit consists of choosing a slate of news articles. The reward might distinguish between clicks on different articles in the slate, and depend on other information such as dwell time. 
+Consider **SimpleNews** to illustrate how the semantics of the decision, outcome and reward can be non-trivial. For example, **SimpleNews** can be modified so that actions correspond to news articles, rather than news topics, and the decision in each experimental unit consists of choosing a slate of news articles.  The outcome might distinguish between clicks on different articles in the slate, and can include other information such as dwell time; the reward might depend on all items included in the outcome. 
 
 ### Scale and feasibility
 
