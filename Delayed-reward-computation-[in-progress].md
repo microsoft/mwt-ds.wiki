@@ -13,12 +13,14 @@ and change 0 to some other number.
 
 ## Complex outcomes
 
-The "outcome" of an experimental unit can consist of one or more "fragments", and the reward can be defined as a function of these fragments. The exact reward definition may be not fully known in advance, or may change in the future. Then it is possible to log all pertinent outcome fragments, and compute the reward later in the Join Service.
-
-See [this Wiki page](https://github.com/Microsoft/mwt-ds/wiki/Logging-auxiliary-info/) for how to log such "complex" outcomes. 
+The "outcome" of an experimental unit can consist of one or more "fragments", and the reward can be defined as a function of these fragments. The exact reward definition may be not fully known in advance, or may change in the future. Then it is possible to log all pertinent outcome fragments (see [this Wiki page](https://github.com/Microsoft/mwt-ds/wiki/Logging-auxiliary-info/) for the details), and compute the reward later in the Join Service.
 
 To compute the reward, open the ASA join query in your Decision Service deployment, look for the line 
    
     ELSE -observation.v -- insert custom reward function using ASA SQL, JavaScript or AzureML
 
-and change -observation.v to a valid expression in the ASA query language.
+and change `-observation.v` to a valid expression in the ASA query language. 
+
+For a concrete example, suppose the logged outcome includes numerical properties A and B, and the reward is is defined as A+B. Then `-observation.v` should be changed to `observation.v.A + observation.v.B`.
+
+
