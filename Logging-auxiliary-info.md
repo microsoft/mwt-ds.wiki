@@ -1,4 +1,4 @@
-The "outcome" of an experimental unit can include info other than the reward. This auxiliary information can be logged using [[ReportOutcome|https://github.com/Microsoft/mwt-ds/blob/master/client/ClientDecisionService/DecisionServiceClient.cs#L327]]. The argument can be any valid JSON string. For example,
+The "outcome" of an experimental unit can include info other than the reward. This auxiliary information (with or without the reward) can be logged using [[ReportOutcome|https://github.com/Microsoft/mwt-ds/blob/master/client/ClientDecisionService/DecisionServiceClient.cs#L327]]. The argument can be any valid JSON string. For example,
 
     ReportOutcome("{\"myReward\" = 1, \"otherInformation\" = \"tablet user\"}", "<eventId>")
 
