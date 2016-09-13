@@ -13,6 +13,10 @@ HOWTOs:
 * [[How to track competing predictions|Dashboard]] in real time.
 * [[How to extract your model|Extract a Model]] for experimentation outside of the DS
 * [[How to delete your instance|Cleaning Up]] to save money, conserve your quota, etc.
+* [[How to log auxiliary info]] in addition to (or instead of) the reward.
+
+More functionality:
+* [[Delayed reward computation]]
 
 [[API Reference]]
 
