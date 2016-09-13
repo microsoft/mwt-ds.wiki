@@ -9,7 +9,7 @@ The default value for the "default reward" is 0. To change it, open the ASA join
 
     WHEN observation IS NULL THEN 0 -- default cost
 
-and change 0 to some other number. 
+and change 0 to the appropriate number. 
 
 ## Complex outcomes
 
