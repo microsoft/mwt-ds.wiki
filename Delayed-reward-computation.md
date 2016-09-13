@@ -5,7 +5,7 @@ The reward does not need to be logged explicitly by the Client Library. Instead,
 When no information is logged about the reward or "outcome" of a given experimental unit, a
 configurable “default reward” is substituted by the Join Service. For example, the absence of a click does not typically get logged explicitly as a specific "no-click" outcome with a specific reward, and the "default reward" is used instead.
  
-The default value for the "default reward" is 0. To change it, open the ASA join query in your Decision Service deployment, see [this Wiki page](https://github.com/Microsoft/mwt-ds/wiki/How-to-access-the-Join-Service). Look for the line 
+The default value for the "default reward" is 0. To change it, open the ASA join query in your Decision Service deployment (see [this Wiki page](https://github.com/Microsoft/mwt-ds/wiki/How-to-access-the-Join-Service)). Look for the line 
 
     WHEN observation IS NULL THEN 0 -- default cost
 
