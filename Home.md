@@ -14,6 +14,7 @@ HOWTOs:
 * [[How to extract your model|Extract a Model]] for experimentation outside of the DS
 * [[How to delete your instance|Cleaning Up]] to save money, conserve your quota, etc.
 * [[How to log auxiliary info]] in addition to (or instead of) the reward.
+* [[How to access the Join Service]]
 
 More functionality:
 * [[Delayed reward computation]]
