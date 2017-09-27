@@ -16,7 +16,7 @@ One needs to decide what contexts, decisions, and rewards mean in your APP:
 
 Once the model is chosen, one should be able to fill in the following table:
 
-                         | SimpleNews                      | Your APP
+|                        | SimpleNews                      | Your APP
 -------------------------|---------------------------------|-----------
 Context                  | {gender, location, time-of-day} |
 Decision                 | a news topic to display         |
