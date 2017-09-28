@@ -36,18 +36,18 @@ Finally, we need the _stationarity interval_: the time interval during which a t
 
 To summarize, one should be able to fill in the last column in the following table:
 
-                         | **SimpleNews**            |      Your APP      
+|                        | **SimpleNews**            |      Your APP      
 -------------------------|---------------------------|-----------------------------
 #features                | 3                         |
 #actions                 | 4 news topics             |
 Typical delay            | 5 sec                     |
-Date rate                | 100 users/sec             |
+Data rate                | 100 users/sec             |
 Rare event frequency     | typical click prob. 2-5%  |
 Stationarity interval    | one week                  |
 
 
 A good rule-of-thumb is that for a successful application of the Decision Service the stationarity interval should be much larger than the typical delay, and moreover we should have
 
-  **StatInterval** x **DataRate** x **RareEventsFreq** >> **#actions** x **#features**
+  **StatInterval** x **DataRate** x **RareEventsFreq** >> **#actions** x **#features**  
 
 The left-hand side is the frequency of rare events, and the right-hand side characterizes the complexity of the learning problem.  This rule is for the default linear representation of policies, with other representations potentially requiring more or less events while yielding more or less benefit.
